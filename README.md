@@ -1,1 +1,1 @@
-# EcoVille
+# EcoKitty
