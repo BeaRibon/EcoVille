@@ -1,13 +1,13 @@
-package com.example.EcoVille;
+package com.example.ecoKitty;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class EcoVilleApplication {
+public class EcoKittyApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(EcoVilleApplication.class, args);
+		SpringApplication.run(EcoKittyApplication.class, args);
 	}
 
 }
